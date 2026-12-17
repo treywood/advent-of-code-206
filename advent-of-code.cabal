@@ -14,6 +14,7 @@ common aoc-day
         base ^>=4.21.0.0,
         advent-of-code:utils,
         megaparsec ^>=9.7.0,
+        containers ^>=0.7,
     default-language: GHC2024
 
 library utils
