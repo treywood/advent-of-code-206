@@ -11,7 +11,7 @@ build-type:         Simple
 common aoc-day
     ghc-options: -Wall
     build-depends:
-        base ^>=4.20.0.0,
+        base ^>=4.21.0.0,
         advent-of-code:utils,
         megaparsec ^>=9.7.0,
     default-language: GHC2024
@@ -20,7 +20,7 @@ library utils
     exposed-modules: Utils
     hs-source-dirs: src
     build-depends:
-        base ^>=4.20.0.0,
+        base ^>=4.21.0.0,
         megaparsec ^>=9.7.0,
     default-language: GHC2024
 
