@@ -1,0 +1,30 @@
+cabal-version:      3.12
+name:               advent-of-code
+version:            0.1.0.0
+license:            MIT
+license-file:       LICENSE
+author:             Trey Wood
+maintainer:         edwinjwood3rd@gmail.com
+category:           Exercise
+build-type:         Simple
+
+common aoc-day
+    ghc-options: -Wall
+    build-depends:
+        base ^>=4.20.0.0,
+        advent-of-code:utils,
+        megaparsec ^>=9.7.0,
+    default-language: GHC2024
+
+library utils
+    exposed-modules: Utils
+    hs-source-dirs: src
+    build-depends:
+        base ^>=4.20.0.0,
+        megaparsec ^>=9.7.0,
+    default-language: GHC2024
+
+executable day-1
+    import:           aoc-day
+    hs-source-dirs:   day-1
+    main-is:          Main.hs

@@ -1,0 +1,2 @@
+#!/usr/bin/env zsh
+cabal run "$1" "inputs/$1.txt"
