@@ -24,8 +24,8 @@ integer = do
         Just '-' -> negate num
         Nothing -> num
 
-notImplemented :: a -> String
-notImplemented _ = "Not Implemented"
+notImplemented :: a -> IO ()
+notImplemented _ = putShowLn "Not Implemented"
 
 putShowLn :: (Show a) => a -> IO ()
 putShowLn = putStrLn . show
