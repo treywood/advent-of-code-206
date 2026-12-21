@@ -34,3 +34,8 @@ executable day-2
     import:           aoc-day
     hs-source-dirs:   day-2
     main-is:          Main.hs
+
+executable day-3
+    import:           aoc-day
+    hs-source-dirs:   day-3
+    main-is:          Main.hs
